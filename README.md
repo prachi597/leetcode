@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0067-add-binary](https://github.com/prachi597/leetcode/tree/master/0067-add-binary) |
 | [0089-gray-code](https://github.com/prachi597/leetcode/tree/master/0089-gray-code) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/prachi597/leetcode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
+| [1295-find-numbers-with-even-number-of-digits](https://github.com/prachi597/leetcode/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1492-the-kth-factor-of-n](https://github.com/prachi597/leetcode/tree/master/1492-the-kth-factor-of-n) |
 | [1884-egg-drop-with-2-eggs-and-n-floors](https://github.com/prachi597/leetcode/tree/master/1884-egg-drop-with-2-eggs-and-n-floors) |
 | [2614-prime-in-diagonal](https://github.com/prachi597/leetcode/tree/master/2614-prime-in-diagonal) |
@@ -42,6 +43,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/prachi597/leetcode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0905-sort-array-by-parity](https://github.com/prachi597/leetcode/tree/master/0905-sort-array-by-parity) |
 | [1051-height-checker](https://github.com/prachi597/leetcode/tree/master/1051-height-checker) |
+| [1295-find-numbers-with-even-number-of-digits](https://github.com/prachi597/leetcode/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/prachi597/leetcode/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
 | [1528-shuffle-string](https://github.com/prachi597/leetcode/tree/master/1528-shuffle-string) |
 | [2022-convert-1d-array-into-2d-array](https://github.com/prachi597/leetcode/tree/master/2022-convert-1d-array-into-2d-array) |
